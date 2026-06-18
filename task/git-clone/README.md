@@ -79,6 +79,7 @@ spec:
 | `commit` | The precise commit SHA that was fetched |
 | `url` | The precise URL that was fetched |
 | `committer-date` | The epoch timestamp of the fetched commit |
+| `commit-tag` | The Git tag pointing at the fetched commit; otherwise the nearest tag from `git describe --tags` (e.g. `v1.0.0-3-gabc1234`), or `no-tag` if none is reachable |
 
 ## Platforms
 
